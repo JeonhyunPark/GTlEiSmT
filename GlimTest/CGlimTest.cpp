@@ -12,5 +12,5 @@ BOOL CGlimTest::InitInstance()
     m_pMainWnd = &dlg;
     dlg.DoModal();
 
-    return FALSE;  // 다이얼로그 기반 앱은 FALSE 리턴
+    return FALSE;
 }
