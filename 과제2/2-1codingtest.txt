@@ -1,0 +1,12 @@
+#include <string>
+#include <vector>
+
+using namespace std;
+
+int solution(int n, int k) {
+    int lamb = n * 12000;                  // 양꼬치 금액
+    int freeDrinks = n / 10;               // 서비스 음료수 개수
+    int drinks = (k - freeDrinks) * 2000;  // 실제 지불 음료수 금액
+    int total = lamb + drinks;            // 총합
+    return total;
+}
